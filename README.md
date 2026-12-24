@@ -1,4 +1,4 @@
-# Social Agent
+# BrandDeskAI-Social Agent
 
 A single-file desktop AI agent for browser-based social media work — it drives a real browser, understands images/video/audio/documents, and **never publishes, replies, DMs or deletes without your explicit approval**.
 
